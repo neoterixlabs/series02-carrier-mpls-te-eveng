@@ -17,5 +17,5 @@ A continuous, 24-node dual-carrier Service Provider & MPLS Traffic Engineering a
 - `samples/phase-11-option-c-bgp-lu.md` — Complete walkthrough & CLI proofs for Inter-AS MPLS VPN Option C (`BGP-LU`)
 
 ## Full Workbook, Web Portal & Complete EVE-NG Kit
-- **Official Portal & 12 Free Unlocked Phases:** https://neoterixlabs.com
+- **Official Portal & 12 Free Unlocked Phases:** https://neoterixlabs.com/labs?series=series-02
 - **Series 01 (Enterprise Backbone — 51 Phases):** https://github.com
