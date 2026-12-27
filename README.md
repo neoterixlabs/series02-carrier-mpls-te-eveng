@@ -18,4 +18,4 @@ A continuous, 24-node dual-carrier Service Provider & MPLS Traffic Engineering a
 
 ## Full Workbook, Web Portal & Complete EVE-NG Kit
 - **Official Portal & 12 Free Unlocked Phases:** https://neoterixlabs.com/labs?series=series-02
-- **Series 01 (Enterprise Backbone — 51 Phases):** https://github.com
+- **Series 01 (Enterprise Backbone — 51 Phases):** https://github.com/neoterixlabs/ccie-enterprise-backbone-eveng
